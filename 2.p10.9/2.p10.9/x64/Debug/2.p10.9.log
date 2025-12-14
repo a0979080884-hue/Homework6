@@ -1,0 +1,4 @@
+﻿  2.p10.9.cpp
+C:\Users\ASUS\OneDrive\桌面\HW6_2025.12.18\2.p10.9\2.p10.9\2.p10.9.cpp(1,9): warning C4067: 未預期的語彙基元，接著前置處理器指示詞 - 必須是新行
+C:\Users\ASUS\OneDrive\桌面\HW6_2025.12.18\2.p10.9\2.p10.9\2.p10.9.cpp(23,12): warning C4244: '引數': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+  2.p10.9.vcxproj -> C:\Users\ASUS\OneDrive\桌面\HW6_2025.12.18\2.p10.9\x64\Debug\2.p10.9.exe
